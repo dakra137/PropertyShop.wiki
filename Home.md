@@ -24,9 +24,10 @@ ps.addProperty("c",0,sc=lambda x:float(ps.a)*float(ps.b),gc=str,recalc=True,doc=
 # create a property which is the product of ps.a * ps.b and is automatically recalculated whenever retrieved.
 ps.addProperty("d",0,gc=lambda x:float(ps.a)*float(ps.b),doc="ps.c = ps.a*ps.b")
 
-ps.b=3.14159265   # set a property
+ps.b=3.141592654   # set properties
+ps.a=2.718281828
 
-print(ps.a, ps.b,ps.c, ps.d) # get properties
+print([ps.a, ps.b,ps.c, ps.d]) # get properties
 
 for item in ps.inventory(): print(item) # print the inventory of properties in this Property Shop
 
