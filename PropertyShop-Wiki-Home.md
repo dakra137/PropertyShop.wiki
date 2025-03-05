@@ -1,8 +1,8 @@
 Welcome to the PropertyShop wiki!
 
-PropertyShop is a module which makes it trivial to create python properties, without a lot of verbose code for each one, or you having to create any object oriented classes or instances. The module does all that for you.
+PropertyShop is a python module which makes it trivial to create python properties, without a lot of verbose code for each one, or you having to create an object oriented class and instance to contain and access your properties. The module does all that for you.
 
-You remain empowered to create the setter and getter customizations to make your properties behave the way you want.
+You remain empowered to specify customizations for each property's setter and getter to make your properties behave the way you want.
 
 Just a quick example:
 ```python
