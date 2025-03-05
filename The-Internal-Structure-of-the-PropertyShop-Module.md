@@ -24,7 +24,7 @@ def PropertyShopFactory
 </pre>
 
 ### Every call to the `PropertyShopFactory` function produces a new instance of a class newly defined by the function. 
-Each unique `PropertyShop` class its own objectID and namespace. This lets different parts of a program create and independently use their own totally independent PropertyShop.
+Each unique `PropertyShop` class has its own objectID and namespace for properties. This lets different parts of a program create and independently use their own totally independent PropertyShop.
 
 ### Similarly, the `addProperty` method defines and customizes new unique setter, getter, deleter, and docstring methods for each new property. 
 The method creates, in the class, a property which refers uniquely to them. No other property points to these same function instances.
