@@ -26,7 +26,14 @@ def PropertyShopFactory
 ### Every call to the `PropertyShopFactory` function produces a new instance of a class newly defined by the function. 
 Each unique `PropertyShop` class its own objectID and namespace. This lets different parts of a program create and independently use their own totally independent PropertyShop.
 
-Similarly, the `addProperty` method defines and customizes new unique setter, getter, deleter, and docstring methods for a new property, and creates a property in the class.
+### Similarly, the `addProperty` method defines and customizes new unique setter, getter, deleter, and docstring methods for each new property. 
+The method creates in the class a property which refers to them.
+
+### Your code must use the PropertyShop instance, not the class. 
+`ps=PropertyShopFactory()` sets `ps` to the instance. Your code sets ( `ps.x=12` ) and gets ( `y=ps.x` ) through the instance, not the class.
+
+- **Warning**: Code such as **`ps.__class__.x=12`** or **`y=type(ps).x`**  does **not** invoke the setter or the getter.
+
 
 ### Where a property's value is stored: 
 - A common convention for properties is to store the internal value of a property named **`foobar`** in a class attribute named **`_foobar`**. Both are attributes in the class containing the property.
